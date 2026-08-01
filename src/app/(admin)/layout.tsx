@@ -16,7 +16,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
               {/* قراءة الاسم من user_metadata */}
               <UserInfo />
             </span>
-            <UserButton afterSignOutUrl="/" />
+            <UserButton />
           </div>
         </nav>
         <main className="p-6">{children}</main>
