@@ -63,7 +63,7 @@ export default function AdminAppointments() {
           <h1 className="text-3xl font-bold">📋 Liste des rendez-vous</h1>
           <div className="flex items-center gap-4">
             <span className="text-sm text-slate-300">{user?.primaryEmailAddress?.emailAddress}</span>
-            <UserButton afterSignOutUrl="/" />
+            <UserButton />
           </div>
         </div>
 
